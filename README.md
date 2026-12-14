@@ -11,7 +11,7 @@ A sunset over a mountain temple, with each of my public repositories appearing i
 Paste this Markdown into a README to display the current animation.
 
 ```markdown
-![Bhargav’s project showcase](https://raw.githubusercontent.com/bhargavm-iiits/Github-Profile-Animation/main/assets/banner.gif)
+![Bhargav’s project showcase](https://raw.githubusercontent.com/Bhargav-AI-dev/Github-Profile-Animation/main/assets/banner.gif)
 ```
 
 ## Rebuild
